@@ -1,4 +1,5 @@
 ## Curriculum Map
+* [Introduction](https://github.com/echen102/project_organic/wiki)
 * [Core Programming Basics](https://github.com/echen102/project_organic/wiki/Core-Programming-Basics)
 	* [Week 1](https://github.com/echen102/project_organic/wiki/Week-1)
 	* [Week 2](https://github.com/echen102/project_organic/wiki/Week-2)
