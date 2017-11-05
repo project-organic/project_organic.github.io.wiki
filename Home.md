@@ -8,3 +8,8 @@ Our curriculum is designed to have 10 sessions, with each session lasting 90 - 1
 
 This wiki page is designed to keep track of and organize curriculum as we develop it, and make the curriculum easily accessible and understandable to all those who want to utilize this resource as well. 
 
+Deadlines
+
+November 15: Finish initial reach outs to schools
+November 30: Soft deadline for curriculum development (electives)
+February 1: Library program application
