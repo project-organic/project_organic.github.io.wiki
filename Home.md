@@ -11,5 +11,7 @@ This wiki page is designed to keep track of and organize curriculum as we develo
 Deadlines
 
 November 15: Finish initial reach outs to schools
+
 November 30: Soft deadline for curriculum development (electives)
+
 February 1: Library program application
